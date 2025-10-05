@@ -12,6 +12,7 @@ import ChannelParsing from "@/pages/ChannelParsing";
 import GroupParsing from "@/pages/GroupParsing";
 import Broadcasting from "@/pages/Broadcasting";
 import AudienceParsing from "@/pages/AudienceParsing";
+import Instructions from "@/pages/Instructions";
 import { useTranslate } from "@/i18n";
 
 function Router() {
@@ -22,6 +23,7 @@ function Router() {
       <Route path="/groups" component={GroupParsing} />
       <Route path="/broadcast" component={Broadcasting} />
       <Route path="/audience" component={AudienceParsing} />
+      <Route path="/instructions" component={Instructions} />
       <Route component={Dashboard} />
     </Switch>
   );
@@ -69,23 +71,18 @@ function App() {
     <QueryClientProvider client={queryClient}>
       <TooltipProvider>
         <div className="min-h-screen bg-background flex flex-col">
-          <header className="sticky top-0 z-50 border-b border-border bg-background">
-            <div className="flex items-center justify-between px-4 h-14">
-              <div className="flex items-center gap-2">
-                <div className="w-8 h-8 rounded-lg bg-primary flex items-center justify-center">
-                  <Send className="w-5 h-5 text-primary-foreground" />
+          <header className="sticky top-0 z-50 bg-background pt-3 px-4">
+            <Link href="/instructions">
+              <button 
+                className="w-full frosted-glass-nav h-12 rounded-2xl flex items-center justify-center gap-2.5 border-[1.5px] border-border/40 hover:border-primary/40 transition-colors"
+                data-testid="button-instructions"
+              >
+                <div className="w-7 h-7 rounded-lg bg-primary flex items-center justify-center">
+                  <Send className="w-4 h-4 text-primary-foreground" />
                 </div>
-                <h1 className="text-lg font-semibold" data-testid="text-app-title">{t.app.title}</h1>
-              </div>
-
-              <div className="flex items-center gap-3">
-                {user && (
-                  <Badge variant="secondary" className="text-xs" data-testid="badge-user">
-                    {user.first_name}
-                  </Badge>
-                )}
-              </div>
-            </div>
+                <h1 className="text-base font-semibold" data-testid="text-app-title">{t.app.title}</h1>
+              </button>
+            </Link>
           </header>
 
           <main className="flex-1 pb-16">
