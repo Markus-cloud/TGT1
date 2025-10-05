@@ -71,10 +71,10 @@ function App() {
     <QueryClientProvider client={queryClient}>
       <TooltipProvider>
         <div className="min-h-screen bg-background flex flex-col">
-          <header className="sticky top-0 z-50 bg-background pt-3 px-4 flex justify-center">
+          <header className="sticky top-0 z-50 pt-3 px-4 flex justify-center">
             <Link href="/instructions">
               <button 
-                className="frosted-glass-nav h-12 px-4 rounded-2xl flex items-center justify-center gap-2.5 hover:bg-background/10 transition-colors"
+                className="frosted-glass-nav h-12 px-4 flex items-center justify-center gap-2.5 hover:brightness-110 transition-all"
                 data-testid="button-instructions"
               >
                 <div className="w-7 h-7 rounded-lg bg-primary flex items-center justify-center">
