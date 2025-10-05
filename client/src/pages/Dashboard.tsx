@@ -53,6 +53,8 @@ export default function Dashboard() {
         </p>
       </div>
 
+      <StatsChart title="Производительность рассылок (Последние 7 дней)" data={chartData} />
+
       <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
         <StatCard 
           title="Спарсено каналов" 
@@ -79,8 +81,6 @@ export default function Dashboard() {
           trend="+2.1% за прошлую неделю"
         />
       </div>
-
-      <StatsChart title="Производительность рассылок (Последние 7 дней)" data={chartData} />
 
       <ActivityFeed activities={mockActivities} />
     </div>

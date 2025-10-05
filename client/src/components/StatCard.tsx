@@ -11,8 +11,8 @@ interface StatCardProps {
 
 export default function StatCard({ title, value, icon: Icon, trend, iconColor = "text-primary" }: StatCardProps) {
   return (
-    <Card className="p-5 aspect-square flex flex-col neumorphic-card">
-      <div className="flex items-start justify-between mb-3">
+    <Card className="p-4 w-full aspect-square flex flex-col neumorphic-card border-[1.5px]">
+      <div className="flex items-start justify-between mb-2.5">
         <div className="p-2.5 rounded-xl bg-primary/20 neumorphic-icon">
           <Icon className={`w-5 h-5 ${iconColor}`} />
         </div>
