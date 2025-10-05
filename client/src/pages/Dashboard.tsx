@@ -53,7 +53,7 @@ export default function Dashboard() {
         </p>
       </div>
 
-      <StatsChart title="Производительность рассылок (Последние 7 дней)" data={chartData} />
+      <StatsChart title="Производительность рассылок" data={chartData} />
 
       <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
         <StatCard 

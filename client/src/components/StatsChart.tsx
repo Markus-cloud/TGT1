@@ -40,7 +40,7 @@ const RoundedBar = (props: any) => {
 
 export default function StatsChart({ title, data, color = "hsl(var(--primary))" }: StatsChartProps) {
   return (
-    <Card className="p-5 neumorphic-card border-[1.5px]">
+    <Card className="p-5 neumorphic-card border-[1.5px] w-[75%]">
       <h3 className="text-base font-semibold mb-5 text-foreground/90" data-testid="text-chart-title">{title}</h3>
       <ResponsiveContainer width="100%" height={200}>
         <BarChart data={data} barGap={0}>
@@ -56,7 +56,7 @@ export default function StatsChart({ title, data, color = "hsl(var(--primary))" 
             fontSize={11}
             axisLine={false}
             tickLine={false}
-            width={30}
+            width={40}
           />
           <Tooltip 
             cursor={false}
@@ -77,6 +77,7 @@ export default function StatsChart({ title, data, color = "hsl(var(--primary))" 
           />
         </BarChart>
       </ResponsiveContainer>
+      <p className="text-xs text-muted-foreground/80 text-center mt-2">Последние 7 дней</p>
     </Card>
   );
 }
