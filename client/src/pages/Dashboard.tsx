@@ -3,6 +3,7 @@ import StatCard from "@/components/StatCard";
 import ActivityFeed from "@/components/ActivityFeed";
 import StatsChart from "@/components/StatsChart";
 import SubscriptionBanner from "@/components/SubscriptionBanner";
+import CircularProgress from "@/components/CircularProgress";
 import { useTranslate } from "@/i18n";
 
 export default function Dashboard() {
@@ -52,6 +53,8 @@ export default function Dashboard() {
           {t.dashboard.subtitle}
         </p>
       </div>
+
+      <CircularProgress progress={75} />
 
       <StatsChart title="Производительность рассылок" data={chartData} />
 
