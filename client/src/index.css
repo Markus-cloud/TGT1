@@ -204,10 +204,10 @@
   --shadow-2xl: 0px 25px 50px -12px hsl(0 0% 0% / 0.70);
   
   /* Neumorphism shadows - Enhanced */
-  --neumorphism-shadow-light: 8px 8px 16px rgba(0, 0, 0, 0.6);
-  --neumorphism-shadow-dark: -8px -8px 16px rgba(255, 255, 255, 0.08);
-  --neumorphism-inset-light: inset 6px 6px 12px rgba(0, 0, 0, 0.5);
-  --neumorphism-inset-dark: inset -6px -6px 12px rgba(255, 255, 255, 0.05);
+  --neumorphism-shadow-light: 8px 8px 16px rgba(0, 0, 0, 0.4);
+  --neumorphism-shadow-dark: -8px -8px 16px rgba(255, 255, 255, 0.12);
+  --neumorphism-inset-light: inset 6px 6px 12px rgba(0, 0, 0, 0.35);
+  --neumorphism-inset-dark: inset -6px -6px 12px rgba(255, 255, 255, 0.08);
 
   /* Fallback for older browsers */
   --sidebar-primary-border: hsl(var(--sidebar-primary));
